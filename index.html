@@ -409,7 +409,7 @@
               </li>
             </ul>
           </div>
-          <button type="button">Leave a review</button>
+          <button type="button" data-modal-open>Leave a review</button>
         </div>
       </section>
     </main>
@@ -474,5 +474,108 @@
         </div>
       </div>
     </footer>
+    <!-- modal -->
+    <div class="backdrop is-open" data-modal>
+      <div class="modal">
+        <button class="modal-close-btn" type="button" data-modal-close>
+          <svg class="modal-svg-icon" fill="none" width="16" height="16">
+            <use href="./images/icons.svg#icon-x-close"></use>
+          </svg>
+        </button>
+        <h2 class="modal-title">
+          LEAVE A REVIEW ABOUT <span class="choco">OUR CHOCOLATE</span>
+        </h2>
+        <form
+          class="modal-form"
+          autocomplete="off"
+          name="review_form"
+          novalidate
+        >
+          <div class="modal-input-box">
+            <label class="modal-label" for="username"
+              >Name
+              <div class="input-box">
+                <input
+                  class="modal-input"
+                  type="text"
+                  id="username"
+                  name="username"
+                  required
+                />
+                <svg class="input-svg" fill="none" width="24" height="24">
+                  <use href="./images/icons.svg#icon-user"></use>
+                </svg>
+              </div>
+            </label>
+          </div>
+          <div class="modal-input-box">
+            <label class="modal-label" for="useremail"
+              >Email
+              <div class="input-box">
+                <input
+                  class="modal-input"
+                  type="email"
+                  id="useremail"
+                  name="useremail"
+                  required
+                />
+                <svg class="input-svg" fill="none" width="24" height="24">
+                  <use href="./images/icons.svg#icon-mail"></use>
+                </svg>
+              </div>
+            </label>
+          </div>
+          <div class="modal-input-box">
+            <label class="modal-label" for="userphone"
+              >Phone number
+              <div class="input-box">
+                <input
+                  class="modal-input"
+                  type="tel"
+                  id="userphone"
+                  name="userphone"
+                  required
+                />
+                <svg class="input-svg" fill="none" width="24" height="24">
+                  <use href="./images/icons.svg#icon-phone"></use>
+                </svg>
+              </div>
+            </label>
+          </div>
+          <div class="textarea-box">
+            <label class="modal-label" for="userreview">Comment</label>
+            <textarea
+              class="modal-textarea"
+              id="userreview"
+              name="userreview"
+              rows="4"
+              required
+            ></textarea>
+          </div>
+          <div class="checkbox-container">
+            <input
+              id="user-privacy"
+              type="checkbox"
+              name="user-privacy"
+              value="true"
+              class="visually-hidden"
+              required
+            />
+            <label class="checkbox" for="user-privacy">
+              <span class="checkbox-custom">
+                <svg class="checkbox-svg" fill="none" width="10" height="10">
+                  <use href="./images/icons.svg#icon-vector_v"></use>
+                </svg>
+              </span>
+
+              I accept the terms and conditions of the
+              <a href="#" class="modal-policy-link">Privacy Policy</a>
+            </label>
+          </div>
+          <button type="submit" class="modal-submit-btn">Send</button>
+        </form>
+      </div>
+    </div>
+    <script src="js/modal.js" defer></script>
   </body>
 </html>

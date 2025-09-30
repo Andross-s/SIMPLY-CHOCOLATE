@@ -27,6 +27,17 @@
               <use href="./images/icons.svg#icon-chocolate"></use>
             </svg>
           </a>
+          <button
+            class="burger-btn"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            data-menu-open
+          >
+            <svg class="burger-icon" fill="none" width="24" height="16">
+              <use href="./images/icons.svg#icon-burger"></use>
+            </svg>
+          </button>
           <ul class="nav-list">
             <li class="list-item"><a href="/index.html">Home</a></li>
             <li class="list-item"><a href="/index.html">How it`s made?</a></li>
@@ -49,6 +60,53 @@
         </nav>
       </div>
     </header>
+    <!-- mobile menu -->
+    <div class="mobile-menu" aria-hidden="true" data-menu>
+      <div class="mobile-menu__panel">
+        <button
+          class="mobile-menu__close"
+          type="button"
+          aria-label="Close menu"
+          data-menu-close
+        >
+          <svg
+            class="mobile-menu__close-icon"
+            fill="none"
+            width="14"
+            height="14"
+          >
+            <use href="./images/icons.svg#icon-x-close"></use>
+          </svg>
+        </button>
+        <nav class="mobile-menu__nav" aria-label="mobile-navigation">
+          <ul class="mobile-menu__list">
+            <li class="mobile-menu__item">
+              <a class="mobile-menu__link" href="/index.html">Home</a>
+            </li>
+            <li class="mobile-menu__item">
+              <a class="mobile-menu__link" href="/index.html">How it`s made?</a>
+            </li>
+            <li class="mobile-menu__item">
+              <a class="mobile-menu__link" href="/index.html"
+                >Chocolate is loved</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="mobile-menu__socials">
+          <a href="#" class="mobile-menu__social-link" aria-label="Instagram">
+            <svg class="mobile-svg-icon" fill="none" width="22" height="22">
+              <use href="./images/icons.svg#icon-instagram"></use>
+            </svg>
+          </a>
+          <a href="#" class="mobile-menu__social-link" aria-label="Twitter">
+            <svg class="mobile-svg-icon" fill="none" width="22" height="22">
+              <use href="./images/icons.svg#icon-twitter"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
     <!-- main -->
     <main>
       <!-- section hero -->
@@ -65,12 +123,14 @@
               </button>
               <a class="btn" href="/index.html"> How it`s made </a>
             </div>
-            <a class="link-scrol" href="/index.html"
-              >scroll down
-              <svg class="hero-svg-icon" fill="none" width="14" height="8">
-                <use href="./images/small-left.svg"></use>
-              </svg>
-            </a>
+            <div class="scrol-down">
+              <a class="link-scrol" href="/index.html"
+                >scroll down
+                <svg class="hero-svg-icon" fill="none" width="10" height="6">
+                  <use href="./images/small-left.svg"></use>
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -164,9 +224,14 @@
                     <img
                       class="taste-img"
                       src="./images/taste-img1.png"
+                      srcset="
+                        ./images/taste-img1.png                  1x,
+                        ./images/taste-img1-mobile-tablet@2x.png 2x
+                      "
+                      sizes="(min-width: 1158px) 206px, (min-width: 768px) 206px, 45vw"
                       alt="mILK CHOCOLATE"
-                      width="206"
-                      height="160"
+                      width="224"
+                      height="171"
                     />
                     <p class="taste-item-text">mILK CHOCOLATE</p>
                   </div>
@@ -195,9 +260,14 @@
                     <img
                       class="taste-img"
                       src="./images/taste-img2.png"
+                      srcset="
+                        ./images/taste-img2.png                  1x,
+                        ./images/taste-img2-mobile-tablet@2x.png 2x
+                      "
+                      sizes="(min-width: 1158px) 206px, (min-width: 768px) 206px, 45vw"
                       alt="Milk"
-                      width="206"
-                      height="160"
+                      width="224"
+                      height="171"
                     />
                     <p class="taste-item-text">Milk</p>
                   </div>
@@ -226,9 +296,14 @@
                     <img
                       class="taste-img"
                       src="./images/taste-img4.png"
+                      srcset="
+                        ./images/taste-img4.png                  1x,
+                        ./images/taste-img4-mobile-tablet@2x.png 2x
+                      "
+                      sizes="(min-width: 1158px) 206px, (min-width: 768px) 206px, 45vw"
                       alt="nuts"
-                      width="206"
-                      height="160"
+                      width="224"
+                      height="171"
                     />
                     <p class="taste-item-text">nuts</p>
                   </div>
@@ -257,9 +332,14 @@
                     <img
                       class="taste-img"
                       src="./images/taste-img3.png"
+                      srcset="
+                        ./images/taste-img3.png           1x,
+                        ./images/taste-img3-tablet@2x.png 2x
+                      "
+                      sizes="(min-width: 1158px) 206px, (min-width: 768px) 206px, 45vw"
                       alt="sEMI - SWEET CHOCOLATE"
-                      width="206"
-                      height="160"
+                      width="224"
+                      height="171"
                     />
                     <p class="taste-item-text">sEMI - SWEET CHOCOLATE</p>
                   </div>
@@ -293,13 +373,36 @@
             hOW IT`S <span class="made-color">made?</span>
           </h2>
           <div class="made-content-box">
-            <img
-              class="made-img"
-              src="./images/hovemade.jpg"
-              alt="hot CHOCOLATE"
-              width="600"
-              height="400"
-            />
+            <picture class="made-picture">
+              <source
+                srcset="
+                  ./images/hovemade.jpg            1x,
+                  ./images/hovemade-desktop@2x.jpg 2x
+                "
+                media="(min-width: 1200px)"
+              />
+              <source
+                srcset="
+                  ./images/hovemade-tablet.jpg    1x,
+                  ./images/hovemade-tablet@2x.jpg 2x
+                "
+                media="(min-width: 768px)"
+              />
+              <source
+                srcset="
+                  ./images/hovemade-mobile.jpg    1x,
+                  ./images/hovemade-mobile@2x.jpg 2x
+                "
+                media="(max-width: 767px)"
+              />
+              <img
+                class="made-img"
+                src="./images/hovemade.jpg"
+                alt="hot CHOCOLATE"
+                width="600"
+                height="400"
+              />
+            </picture>
             <div class="made-content">
               <div class="made-text-content">
                 <h3 class="made-subtitle">
@@ -356,6 +459,8 @@
                   <img
                     class="review-img"
                     src="./images/viktoria.jpg"
+                    srcset="./images/viktoria.jpg 1x, ./images/viktoria.jpg 2x"
+                    sizes="80px"
                     alt="Victoria Dobrzhanska"
                     width="80"
                     height="80"
@@ -374,6 +479,8 @@
                   <img
                     class="review-img"
                     src="./images/nazar.jpg"
+                    srcset="./images/nazar.jpg 1x, ./images/nazar.jpg 2x"
+                    sizes="80px"
                     alt="Nazar Babenko"
                     width="80"
                     height="80"
@@ -393,6 +500,8 @@
                   <img
                     class="review-img"
                     src="./images/olena.jpg"
+                    srcset="./images/olena.jpg 1x, ./images/olena.jpg 2x"
+                    sizes="80px"
                     alt="Olena Kampusch"
                     width="80"
                     height="80"
@@ -440,7 +549,7 @@
         </div>
         <div class="footer-nav">
           <nav aria-label="footer-navigation" class="nav-footer">
-            <ul class="nav-list">
+            <ul class="footer-nav-list">
               <li class="list-item-footer"><a href="/index.html">Home</a></li>
               <li class="list-item-footer">
                 <a href="/index.html">How it`s made?</a>
@@ -474,8 +583,8 @@
         </div>
       </div>
     </footer>
-    <!-- modal -->
-    <div class="backdrop is-open" data-modal>
+    <!-- ====== MODAL ====== -->
+    <div class="backdrop" data-modal>
       <div class="modal">
         <button class="modal-close-btn" type="button" data-modal-close>
           <svg class="modal-svg-icon" fill="none" width="16" height="16">
@@ -577,5 +686,6 @@
       </div>
     </div>
     <script src="js/modal.js" defer></script>
+    <script src="js/menu.js" defer></script>
   </body>
 </html>

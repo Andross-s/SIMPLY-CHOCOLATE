@@ -50,8 +50,6 @@ button {
 }
 
 .container {
-  /* max-width: 1168px; */
-  /* max-width: 375px; */
   width: 100%;
   padding-left: 20px;
   padding-right: 20px;
@@ -92,7 +90,7 @@ button {
   vertical-align: middle;
 }
 
-/* Burger button (mobile) */
+/*======= Burger button (mobile) =======*/
 .burger-btn {
   display: inline-flex;
   align-items: center;
@@ -104,11 +102,12 @@ button {
   cursor: pointer;
   margin-left: auto;
 }
+
 .burger-icon {
   fill: #111;
 }
 
-/* Mobile menu panel */
+/*========= Mobile menu panel =========*/
 .mobile-menu {
   position: fixed;
   inset: 0;
@@ -118,9 +117,11 @@ button {
   justify-content: flex-end;
   z-index: 1200;
 }
+
 .mobile-menu.is-open {
   display: flex;
 }
+
 .mobile-menu__panel {
   width: 100%;
   height: 100%;
@@ -130,6 +131,7 @@ button {
   display: flex;
   flex-direction: column;
 }
+
 .mobile-menu__close {
   position: absolute;
   top: 20px;
@@ -143,19 +145,23 @@ button {
   align-items: center;
   justify-content: center;
 }
+
 .mobile-menu__close-icon {
   stroke-width: 2px;
   stroke: #fff;
 }
+
 .mobile-menu__nav {
   margin-top: 136px;
 }
+
 .mobile-menu__list {
   display: flex;
   flex-direction: column;
   gap: 24px;
   list-style: none;
 }
+
 .mobile-menu__link {
   font-weight: 500;
   font-size: 36px;
@@ -164,15 +170,18 @@ button {
   color: #fff;
   text-decoration: none;
 }
+
 .mobile-menu__link:hover,
 .mobile-menu__link:focus {
   color: #fd9222;
 }
+
 .mobile-menu__socials {
   margin-top: auto;
   display: flex;
   gap: 18px;
 }
+
 .mobile-menu__social-link {
   display: inline-flex;
   align-items: center;
@@ -226,7 +235,6 @@ button {
 
 .networks-svg-icon {
   vertical-align: middle;
-
   fill: none;
   stroke: #111;
   stroke-width: 2;
@@ -237,7 +245,7 @@ button {
   stroke: #fd9222;
 }
 
-/* section hero */
+/*========== section hero ==========*/
 
 .hero {
   background-color: #1e1823;
@@ -339,8 +347,6 @@ button {
 
 .link-scrol {
   font-weight: 500;
-  /* font-size: 14px;
-  line-height: 1.29; */
   font-size: 12px;
   line-height: 1.17;
   letter-spacing: -0.03em;
@@ -357,9 +363,6 @@ button {
 }
 
 .hero-svg-icon {
-  /* width: 38px;
-  height: 38px;
-  margin-left: 14px; */
   width: 28px;
   height: 28px;
   margin-left: 12px;
@@ -376,7 +379,7 @@ button {
   stroke: #fff;
 }
 
-/* section Benefits */
+/*========== section Benefits ==========*/
 
 .visually-hidden {
   position: absolute;
@@ -392,39 +395,27 @@ button {
 }
 
 .benefits {
-  /* max-width: 1200px;
-  margin: 72px auto; */
   max-width: 375px;
-  margin-top: 60px;
+  margin: 60px auto 0 auto;
   background: #1e1823;
-  /* padding: 50px 50px 50px 50px; */
   padding: 20px;
 }
 
 .benefits-content {
   display: flex;
-  /* flex-wrap: wrap;
-  flex-direction: column; */
   align-items: center;
 }
 
 .benefits-list {
   display: flex;
-  /* flex-direction: row; */
   flex-wrap: wrap;
   justify-content: space-between;
   align-content: flex-start;
-  /* gap: 15px; */
   gap: 20px;
-}
-
-.benefits-list .benefit-item {
-  /* flex-basis: calc((100% - 140px) / 3); */
 }
 
 .benefit-item {
   position: relative;
-  /* padding-right: 18px; */
   padding-right: 28px;
 }
 
@@ -459,10 +450,9 @@ button {
   color: rgba(255, 255, 255, 0.7);
 }
 
-/* taste section */
+/*========= taste section =========*/
 
 .taste {
-  /* margin: 100px auto; */
   margin: 60px auto;
 }
 
@@ -500,12 +490,9 @@ button {
 
 .taste-images-list {
   display: flex;
-  /* flex-direction: row; */
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  /* justify-content: space-between;
-  align-content: flex-start; */
   gap: 20px;
 }
 
@@ -561,7 +548,6 @@ button {
   position: relative;
   width: 100%;
   height: 100%;
-  /* padding-left: 32px; */
   padding-left: 28px;
 }
 
@@ -622,9 +608,7 @@ button {
   display: block;
   font-weight: 400;
   font-size: 10px;
-
-  /* line-height: 12px; */
-  line-height: 120%;
+  line-height: 1.2;
   color: #fff;
   border-radius: 35px;
   padding: 6px 16px;
@@ -639,9 +623,7 @@ button {
   display: block;
   font-weight: 400;
   font-size: 10px;
-
-  /* line-height: 12px; */
-  line-height: 120%;
+  line-height: 1.2;
   color: #111;
   border: 1px solid #fd9222;
   border-radius: 35px;
@@ -656,9 +638,7 @@ button {
   width: 230px;
   font-weight: 400;
   font-size: 14px;
-
-  /* line-height: 18px; */
-  line-height: 129%;
+  line-height: 1.29;
   letter-spacing: -0.02em;
   color: #111;
   text-align: left;
@@ -667,16 +647,10 @@ button {
   overflow-y: auto;
 }
 
-/* section how it`s made */
-
-.how-made {
-  /* margin: 100px auto; */
-}
+/*======== section how it`s made ========*/
 
 .made-title {
   font-weight: 600;
-  /* font-size: 24px;
-  line-height: 1.17; */
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: -0.03em;
@@ -716,9 +690,7 @@ button {
 .made-subtitle {
   font-weight: 600;
   font-size: 18px;
-
-  /* line-height: 24px; */
-  line-height: 133%;
+  line-height: 1.33;
   color: #111;
   margin-bottom: 20px;
   padding: 0;
@@ -756,8 +728,7 @@ button {
 .made-text {
   font-weight: 400;
   font-size: 14px;
-  /* line-height: 18px; */
-  line-height: 129%;
+  line-height: 1.29;
   letter-spacing: -0.02em;
   color: #111;
   padding: 0;
@@ -765,7 +736,7 @@ button {
   text-align: left;
 }
 
-/* section reviews */
+/*========== section reviews ==========*/
 
 .reviews {
   margin: 60px auto;
@@ -774,8 +745,6 @@ button {
 
 .review-title {
   font-weight: 600;
-  /* font-size: 24px;
-  line-height: 1.17; */
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: -0.03em;
@@ -879,7 +848,7 @@ button {
   color: #fff;
 }
 
-/* footer section */
+/*========= footer section =========*/
 .footer {
   max-width: 375px;
   background: #1e1823;
@@ -974,7 +943,7 @@ button {
   color: #fd9222;
 }
 
-/* footer-form */
+/*========= footer-form =========*/
 
 input {
   font-family: inherit;
@@ -1017,7 +986,7 @@ input {
   color: #fd9222;
 }
 
-/* modal styles */
+/*======== modal styles ========*/
 
 .backdrop {
   position: fixed;
@@ -1050,9 +1019,9 @@ input {
   transform: translate(-50%, -50%);
   background-color: #fafafa;
   border-radius: 15px;
-  width: 311px;
+  width: 335px;
   height: 100%;
-  padding: 24px;
+  padding: 32px 24px;
   box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12),
     0 2px 1px 0 rgba(0, 0, 0, 0.2);
   transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
@@ -1067,8 +1036,8 @@ input {
   position: absolute;
   top: 14px;
   right: 14px;
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   background-color: transparent;
   border: none;
   cursor: pointer;
@@ -1080,7 +1049,9 @@ input {
 .modal-svg-icon {
   fill: none;
   stroke: #111;
-  stroke-width: 2;
+  stroke-width: 4;
+  width: 14px;
+  height: 14px;
 }
 
 .modal-close-btn:hover + .modal-svg-icon,
@@ -1089,15 +1060,15 @@ input {
 }
 
 .modal-title {
-  max-width: 300px;
+  max-width: 255px;
   font-weight: 600;
-  font-size: 24px;
-  line-height: 117%;
+  font-size: 20px;
+  line-height: 1.2;
   letter-spacing: -0.03em;
   text-transform: uppercase;
   text-align: start;
   color: #111;
-  margin-bottom: 40px;
+  margin-bottom: 32px;
   padding-top: 0;
 }
 
@@ -1107,7 +1078,7 @@ input {
 }
 
 .modal-input-box {
-  margin-bottom: 18px; /* Відступ знизу між лейблом і полем вводу */
+  margin-bottom: 14px; /* Відступ знизу між лейблом і полем вводу */
 }
 
 .modal-label {
@@ -1115,26 +1086,26 @@ input {
   position: relative;
   flex-direction: column;
   font-weight: 400;
-  font-size: 14px;
-  letter-spacing: -0.02em;
+  font-size: 13px;
+  letter-spacing: 0.02em;
   color: rgba(64, 64, 64, 0.3);
-  margin-bottom: 8px;
+  margin-bottom: 4px;
 }
 
 .input-box {
-  margin-top: 8px;
+  margin-top: 4px;
   position: relative;
 }
 
 .modal-input {
   position: relative;
   width: 100%;
-  height: 68px;
+  height: 45px;
   background-color: transparent;
   border: 1px solid rgba(17, 17, 17, 0.05);
   border-radius: 13px;
-  padding: 22px 24px;
-  padding-left: 62px;
+  padding: 13px 18px;
+  padding-left: 43px;
   margin: 0;
   box-shadow: 0 5px 5px 0 rgba(0, 0, 0, 0.03);
   outline: transparent; /* Убираємо стандартну обводку */
@@ -1149,13 +1120,14 @@ input {
 }
 
 .input-svg {
+  width: 17px;
+  height: 17px;
   pointer-events: none; /* Вимікаємо взаємодію з іконкою */
-
   stroke: #111;
   stroke-width: 2;
   position: absolute;
   top: 50%;
-  left: 24px;
+  left: 18px;
   transform: translateY(-50%);
   transition: stroke 250ms cubic-bezier(0.4, 0, 0.2, 1); /* Плавна зміна кольору */
 }
@@ -1166,22 +1138,29 @@ input {
 }
 
 .textarea-box {
-  margin-bottom: 22px; /* Відступ знизу між лейблом і текстовим полем */
+  margin-bottom: 18px; /* Відступ знизу між лейблом і текстовим полем */
 }
 
 .modal-textarea {
   position: relative;
   width: 100%;
-  height: 136px;
+  height: 112px;
   background-color: transparent;
   border: 1px solid rgba(17, 17, 17, 0.05);
   border-radius: 13px;
-  padding: 22px 24px;
+  padding: 14px 18px;
   margin: 0;
   box-shadow: 0 5px 5px 0 rgba(0, 0, 0, 0.03);
   outline: transparent; /* Убираємо стандартну обводку */
   transition: border 250ms cubic-bezier(0.4, 0, 0.2, 1); /* Плавна зміна кольору рамки */
   resize: none; /* Вимикаємо зміну розміру */
+}
+
+.modal-textarea::placeholder {
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: -0.02em;
+  color: rgba(64, 64, 64, 0.3);
 }
 
 .modal-textarea:focus,
@@ -1191,14 +1170,16 @@ input {
 }
 
 .checkbox-container {
-  margin-bottom: 42px;
+  margin-bottom: 32px;
 }
 
 .checkbox {
+  display: flex;
   align-items: center;
   font-weight: 400;
-  font-size: 14px;
-  letter-spacing: -0.02em;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
   color: rgba(64, 64, 64, 0.6);
   cursor: pointer;
 }
@@ -1211,7 +1192,7 @@ input {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-right: 12px;
+  margin-right: 8px;
   vertical-align: middle;
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
     border 250ms cubic-bezier(0.4, 0, 0.2, 1),
@@ -1229,6 +1210,10 @@ input[type="checkbox"]:checked + label .checkbox-custom {
   fill: #fff;
 }
 
+.checkbox-text {
+  display: block;
+}
+
 .modal-policy-link {
   text-decoration: underline;
   text-decoration-skip-ink: none;
@@ -1237,9 +1222,9 @@ input[type="checkbox"]:checked + label .checkbox-custom {
 
 .modal-submit-btn {
   border-radius: 100px;
-  padding: 14px 40px;
-  min-width: 117px;
-  height: 45px;
+  padding: 12px 28px;
+  min-width: 93px;
+  height: 41px;
   font-weight: 600;
   font-size: 14px;
   color: #fff;
@@ -1278,6 +1263,8 @@ input[type="checkbox"]:checked + label .checkbox-custom {
   }
 
   .hero {
+    width: 768px;
+
     background-image: linear-gradient(
         rgba(17, 17, 17, 0.4),
         rgba(17, 17, 17, 0.4)
@@ -1343,7 +1330,7 @@ input[type="checkbox"]:checked + label .checkbox-custom {
 
   .benefits {
     max-width: 768px;
-    margin-top: 40px;
+    margin: 40px auto 0 auto;
     padding: 50px 32px 50px 32px;
   }
 
@@ -1388,10 +1375,7 @@ input[type="checkbox"]:checked + label .checkbox-custom {
     flex-basis: calc((100% - 32px) / 2);
   }
 
-  .taste-img {
-  }
-
-  /* section how it`s made */
+  /*========= section how it`s made =========*/
 
   .made-title {
     font-size: 24px;
@@ -1503,13 +1487,71 @@ input[type="checkbox"]:checked + label .checkbox-custom {
 
   .modal {
     width: 517px;
-    min-height: 623px;
+    max-height: 794px;
     padding: 40px;
   }
 
   .modal-close-btn {
     top: 26px;
     right: 26px;
+    width: 28px;
+    height: 28px;
+  }
+
+  .modal-svg-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .modal-title {
+    max-width: 300px;
+    font-size: 24px;
+    line-height: 1.17;
+    margin-bottom: 40px;
+  }
+
+  .modal-input-box {
+    margin-bottom: 18px;
+  }
+
+  .modal-label {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  .modal-input {
+    height: 68px;
+    padding: 22px 24px;
+    padding-left: 62px;
+  }
+
+  .input-svg {
+    left: 24px;
+    width: 24px;
+    height: 24px;
+  }
+
+  .textarea-box {
+    margin-bottom: 22px; /* Відступ знизу між лейблом і текстовим полем */
+  }
+
+  .modal-textarea {
+    height: 136px;
+    padding: 22px 24px;
+  }
+
+  .checkbox-container {
+    margin-bottom: 42px;
+  }
+
+  .checkbox {
+    font-size: 14px;
+  }
+
+  .modal-submit-btn {
+    padding: 14px 40px;
+    min-width: 117px;
+    height: 45px;
   }
 }
 
@@ -1533,6 +1575,7 @@ input[type="checkbox"]:checked + label .checkbox-custom {
   }
 
   .hero {
+    width: 1200px;
     background-image: linear-gradient(
         rgba(17, 17, 17, 0.4),
         rgba(17, 17, 17, 0.4)
@@ -1562,7 +1605,7 @@ input[type="checkbox"]:checked + label .checkbox-custom {
 
   .benefits {
     max-width: 1200px;
-    margin-top: 72px;
+    margin: 72px auto 0 auto;
     padding: 50px 50px 50px 50px;
   }
 
